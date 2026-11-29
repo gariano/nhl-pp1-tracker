@@ -14,10 +14,10 @@
     "Dylan Guenther"
   ],
   "Boston Bruins": [
-    "Morgan Geekie",
     "Elias Lindholm",
     "Pavel Zacha",
     "JJ Peterka",
+    "Morgan Geekie",
     "Charlie McAvoy"
   ],
   "Buffalo Sabres": [
@@ -85,15 +85,15 @@
   ],
   "Florida Panthers": [
     "Brady Tkachuk",
+    "Aleksander Barkov",
     "Sam Reinhart",
-    "Carter Verhaeghe",
     "Seth Jones",
     "Matthew Tkachuk"
   ],
   "Los Angeles Kings": [
-    "Adrian Kempe",
+    "Mats Zuccarello",
     "Quinton Byfield",
-    "Alex Laferriere",
+    "Kevin Fiala",
     "Artemi Panarin",
     "Brandt Clarke"
   ],
@@ -147,9 +147,9 @@
     "Jake Sanderson"
   ],
   "Philadelphia Flyers": [
-    "Porter Martone",
-    "Denver Barkey",
-    "Michael Bunting",
+    "Tyson Foerster",
+    "Christian Dvorak",
+    "Travis Konecny",
     "Trevor Zegras",
     "Jamie Drysdale"
   ],
