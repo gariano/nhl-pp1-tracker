@@ -7,16 +7,16 @@
     "Cutter Gauthier"
   ],
   "Utah Mammoth": [
-    "Logan Cooley",
+    "Anders Lee",
     "Vincent Trocheck",
+    "Dylan Guenther",
     "Clayton Keller",
-    "Mikhail Sergachev",
-    "Dylan Guenther"
+    "Zac Jones"
   ],
   "Boston Bruins": [
-    "Elias Lindholm",
-    "Pavel Zacha",
     "JJ Peterka",
+    "Pavel Zacha",
+    "James Hagens",
     "Morgan Geekie",
     "Charlie McAvoy"
   ],
@@ -126,16 +126,16 @@
     "Luke Hughes"
   ],
   "New York Islanders": [
-    "Victor Eklund",
-    "Mathew Barzal",
     "Brayden Schenn",
-    "Matthew Schaefer",
-    "Bo Horvat"
+    "Bo Horvat",
+    "Matias Maccelli",
+    "Mathew Barzal",
+    "Matthew Schaefer"
   ],
   "New York Rangers": [
-    "Tye Kartye",
-    "J.T. Miller",
     "Alexis Lafrenière",
+    "J.T. Miller",
+    "Pavel Dorofeyev",
     "Mika Zibanejad",
     "Adam Fox"
   ],
@@ -149,14 +149,14 @@
   "Philadelphia Flyers": [
     "Tyson Foerster",
     "Christian Dvorak",
-    "Travis Konecny",
+    "Porter Martone",
     "Trevor Zegras",
     "Jamie Drysdale"
   ],
   "Pittsburgh Penguins": [
-    "Ben Kindel",
+    "Bryan Rust",
     "Evgeni Malkin",
-    "Tommy Novak",
+    "Rickard Rakell",
     "Erik Karlsson",
     "Sidney Crosby"
   ],
@@ -210,17 +210,17 @@
     "Mitch Marner"
   ],
   "Washington Capitals": [
-    "Tom Wilson",
-    "Justin Sourdif",
-    "Dylan Strome",
-    "Alex Ovechkin",
-    "Jakob Chychrun"
+    "Ilya Protas",
+    "Pierre-Luc Dubois",
+    "Alex Tuch",
+    "Ryan Leonard",
+    "Cole Hutson"
   ],
   "Winnipeg Jets": [
     "Gabriel Vilardi",
     "Mark Scheifele",
     "Cole Perfetti",
-    "Neal Pionk",
+    "Josh Morrissey",
     "Kyle Connor"
   ]
 }
