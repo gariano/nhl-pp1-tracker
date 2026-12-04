@@ -1,8 +1,8 @@
 {
   "Anaheim Ducks": [
-    "Alex Killorn",
-    "Mikael Granlund",
     "Beckett Sennecke",
+    "Leo Carlsson",
+    "Mikael Granlund",
     "Jackson Lacombe",
     "Cutter Gauthier"
   ],
@@ -21,7 +21,7 @@
     "Charlie McAvoy"
   ],
   "Buffalo Sabres": [
-    "Josh Doan",
+    "Zach Benson",
     "Jiri Kulich",
     "Jack Quinn",
     "Tage Thompson",
@@ -35,16 +35,16 @@
     "Zayne Parekh"
   ],
   "Carolina Hurricanes": [
-    "Andrei Svechnikov",
-    "Sebastian Aho",
+    "Taylor Hall",
+    "Seth Jarvis",
     "Jackson Blake",
-    "Nikolaj Ehlers",
+    "Sebastian Aho",
     "Shayne Gostisbehere"
   ],
   "Chicago Blackhawks": [
-    "Roman Kantserov",
+    "Tyler Bertuzzi",
     "Frank Nazar",
-    "Ryan Greene",
+    "Roman Kantserov",
     "Sam Rinzel",
     "Anton Frondell"
   ],
@@ -101,7 +101,7 @@
     "Maxim Shabanov",
     "Joel Eriksson Ek",
     "Kirill Kaprizov",
-    "Brock Faber",
+    "Quinn Hughes",
     "Matt Boldy"
   ],
   "Montreal Canadiens": [
@@ -119,7 +119,7 @@
     "Roman Josi"
   ],
   "New Jersey Devils": [
-    "Jesper Bratt",
+    "Timo Meier",
     "Nico Hischier",
     "Connor Brown",
     "Jack Hughes",
@@ -135,7 +135,7 @@
   "New York Rangers": [
     "Alexis Lafrenière",
     "J.T. Miller",
-    "Pavel Dorofeyev",
+    "Eeli Tolvanen",
     "Mika Zibanejad",
     "Adam Fox"
   ],
@@ -165,7 +165,7 @@
     "Alexander Wennberg",
     "Tyler Toffoli",
     "Macklin Celebrini",
-    "Dmitry Orlov"
+    "Luca Cagnoni"
   ],
   "Seattle Kraken": [
     "Kaapo Kakko",
