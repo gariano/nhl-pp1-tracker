@@ -16,7 +16,7 @@
   "Boston Bruins": [
     "Morgan Geekie",
     "Pavel Zacha",
-    "JJ Peterka",
+    "Casey Mittelstadt",
     "David Pastrnak",
     "Charlie McAvoy"
   ],
@@ -36,7 +36,7 @@
   ],
   "Carolina Hurricanes": [
     "Taylor Hall",
-    "Seth Jarvis",
+    "Jordan Staal",
     "Jackson Blake",
     "Sebastian Aho",
     "Shayne Gostisbehere"
@@ -53,11 +53,11 @@
     "Nazem Kadri",
     "Nicolas Roy",
     "Cale Makar",
-    "Adam Beckman"
+    "Martin Necas"
   ],
   "Columbus Blue Jackets": [
     "Matthew Knies",
-    "Adam Fantilli",
+    "Luca Del Bel Belluz",
     "Charlie Coyle",
     "Zach Werenski",
     "Kent Johnson"
@@ -155,10 +155,10 @@
   ],
   "Pittsburgh Penguins": [
     "Bryan Rust",
-    "Evgeni Malkin",
+    "Sidney Crosby",
     "Rickard Rakell",
     "Erik Karlsson",
-    "Sidney Crosby"
+    "Evgeni Malkin"
   ],
   "San Jose Sharks": [
     "Ivar Stenberg",
@@ -196,7 +196,7 @@
     "Auston Matthews"
   ],
   "Vancouver Canucks": [
-    "Paul Cotter",
+    "Liam Ohgren",
     "Marco Rossi",
     "Brock Boeser",
     "Jonathan Lekkerimaki",
