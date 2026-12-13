@@ -36,9 +36,9 @@
   ],
   "Carolina Hurricanes": [
     "Andrei Svechnikov",
-    "Seth Jarvis",
-    "Jackson Blake",
     "Sebastian Aho",
+    "Jackson Blake",
+    "Nikolaj Ehlers",
     "Shayne Gostisbehere"
   ],
   "Chicago Blackhawks": [
@@ -91,16 +91,16 @@
     "Matthew Tkachuk"
   ],
   "Los Angeles Kings": [
-    "Mats Zuccarello",
+    "Kevin Fiala",
     "Alex Laferriere",
     "Adrian Kempe",
     "Artemi Panarin",
-    "Brandt Clarke"
+    "Erik Gustafsson"
   ],
   "Minnesota Wild": [
     "Maxim Shabanov",
     "Joel Eriksson Ek",
-    "Kirill Kaprizov",
+    "Bobby Brink",
     "Quinn Hughes",
     "Matt Boldy"
   ],
@@ -176,7 +176,7 @@
   ],
   "St. Louis Blues": [
     "Jake Neighbours",
-    "Robert Thomas",
+    "Pavel Buchnevich",
     "Mason McTavish",
     "Jimmy Snuggerud",
     "Philip Broberg"
@@ -186,7 +186,7 @@
     "Brayden Point",
     "Gage Goncalves",
     "John Carlson",
-    "Charle-Edouard D'Astous"
+    "Lucas Mercuri"
   ],
   "Toronto Maple Leafs": [
     "Kirill Marchenko",
@@ -200,10 +200,10 @@
     "Marco Rossi",
     "Brock Boeser",
     "Filip Hronek",
-    "Liam Ohgren"
+    "Elias Pettersson"
   ],
   "Vegas Golden Knights": [
-    "Trevor Connelly",
+    "Tomas Hertl",
     "Jack Eichel",
     "Mark Stone",
     "Mitch Marner",
